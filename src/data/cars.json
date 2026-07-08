@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "Mercedes-Benz C 200",
+    "category": "Sedan",
+    "location": "Downtown Branch",
+    "price": "$95/day",
+    "year": "2026",
+    "status": "Available",
+    "description": "A refined executive sedan with an air-suspension ride, ambient cabin lighting, and the latest MBUX infotainment suite.",
+    "image": "/cars/car-01.jpg"
+  },
+  {
+    "id": 2,
+    "name": "BMW X5",
+    "category": "SUV",
+    "location": "Airport Branch",
+    "price": "$140/day",
+    "year": "2026",
+    "status": "Available",
+    "description": "A commanding SUV that pairs xDrive all-wheel drive with a plush interior and a torque-rich straight-six engine.",
+    "image": "/cars/car-02.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Audi A6",
+    "category": "Sedan",
+    "location": "Downtown Branch",
+    "price": "$110/day",
+    "year": "2025",
+    "status": "Booked",
+    "description": "Quattro all-wheel drive and Audi's virtual cockpit come together in a sedan built for long, quiet highway miles.",
+    "image": "/cars/car-03.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Porsche Cayenne",
+    "category": "SUV",
+    "location": "Airport Branch",
+    "price": "$220/day",
+    "year": "2026",
+    "status": "Available",
+    "description": "Sports-car handling in an SUV body — adaptive air suspension, a snarling V6, and a beautifully finished cabin.",
+    "image": "/cars/car-04.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Lexus ES 300",
+    "category": "Sedan",
+    "location": "Downtown Branch",
+    "price": "$105/day",
+    "year": "2025",
+    "status": "Coming Soon",
+    "description": "Whisper-quiet, hybrid-efficient, and finished with Lexus's signature obsessive attention to detail.",
+    "image": "/cars/car-05.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Range Rover Evoque",
+    "category": "SUV",
+    "location": "Airport Branch",
+    "price": "$175/day",
+    "year": "2026",
+    "status": "Available",
+    "description": "Compact on the outside, commanding on the inside — Evoque brings full-size Range Rover presence to the city.",
+    "image": "/cars/car-06.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Volvo XC60",
+    "category": "SUV",
+    "location": "Downtown Branch",
+    "price": "$130/day",
+    "year": "2025",
+    "status": "Available",
+    "description": "Scandinavian minimalism meets class-leading safety tech — built for families who don't compromise on design.",
+    "image": "/cars/car-07.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Jaguar F-Pace",
+    "category": "SUV",
+    "location": "Airport Branch",
+    "price": "$150/day",
+    "year": "2026",
+    "status": "Booked",
+    "description": "A driver-focused SUV with rear-wheel-biased dynamics and a cabin trimmed in real leather and aluminum.",
+    "image": "/cars/car-08.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Maserati Ghibli",
+    "category": "Sedan",
+    "location": "Downtown Branch",
+    "price": "$260/day",
+    "year": "2025",
+    "status": "Available",
+    "description": "An Italian sport sedan with a Ferrari-built engine note and handcrafted interior detailing.",
+    "image": "/cars/car-09.jpg"
+  }
+]
